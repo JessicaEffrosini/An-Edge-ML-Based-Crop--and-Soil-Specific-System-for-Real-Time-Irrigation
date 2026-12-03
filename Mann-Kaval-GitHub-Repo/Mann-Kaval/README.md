@@ -27,7 +27,10 @@ Many farms still irrigate and apply fertilizer on fixed schedules, and soil defi
 <!--Embed the system architecture diagram as shown below-->
 ![System architecture](img/architecture.png)
 
-Design diagrams: [use case](img/usecase.png), [class](img/class.png), [object](img/object.png), [sequence](img/sequence.png), [activity (edge alert logic)](img/activity.png).
+Design diagrams: ![use case](img/usecase.png),
+![class](img/class.png),! [object](img/object.png),
+![sequence](img/sequence.png),
+![activity (edge alert logic)](img/activity.png).
 
 ## Repository layout
 ```
